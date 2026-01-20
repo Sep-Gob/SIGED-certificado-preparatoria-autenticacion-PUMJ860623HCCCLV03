@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-PUMJ860623HCCCLV03
+PUMJ860623HCCCLV03
